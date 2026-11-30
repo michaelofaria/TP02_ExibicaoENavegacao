@@ -1,0 +1,304 @@
+{
+  "lugares": [
+    {
+      "id": "1",
+      "nome": "Praça da Liberdade",
+      "descricao": "O principal circuito cultural e histórico de Belo Horizonte.",
+      "conteudo": "A Praça da Liberdade é um dos espaços mais importantes de Belo Horizonte, reunindo museus, centros culturais, jardins históricos e edifícios de grande relevância arquitetônica. Integrante do Circuito Liberdade, é um dos destinos turísticos mais visitados da capital mineira.",
+      "categoria": "Turismo Cultural",
+      "bairro": "Funcionários",
+      "endereco": "Praça da Liberdade, Belo Horizonte - MG",
+      "visitacao": "Muito Alta",
+      "melhorPeriodo": "Abril a Setembro, período de clima seco e agradável",
+      "patrimonio": "Conjunto arquitetônico e paisagístico tombado pelo patrimônio histórico de Minas Gerais",
+      "curiosidade": "A praça foi inaugurada juntamente com Belo Horizonte em 1897 e durante décadas abrigou a sede do Governo de Minas Gerais.",
+      "destaque": true,
+      "imagemPrincipal": "./assets/imagens/praca/pcliberdade3.jpg",
+      "latitude": -19.9325,
+      "longitude": -43.9378,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Palácio da Liberdade",
+          "imagem": "./assets/imagens/praca/pc.png"
+        },
+        {
+          "id": 2,
+          "titulo": "Ypê Roxo e o Edifício Niemeyer",
+          "imagem": "./assets/imagens/praca/pcliberdade4.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Alameda de Palmeiras Imperiais",
+          "imagem": "./assets/imagens/praca/pcliberdade2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "nome": "Mercado Central",
+      "descricao": "Um dos locais mais tradicionais e visitados de Belo Horizonte.",
+      "conteudo": "Fundado em 1929, o Mercado Central é considerado um dos principais pontos turísticos de Belo Horizonte. O espaço reúne centenas de lojas que oferecem produtos típicos de Minas Gerais, incluindo queijos, doces, cafés, artesanato, temperos e refeições tradicionais da culinária mineira.",
+      "categoria": "Gastronomia e Cultura",
+      "bairro": "Centro",
+      "endereco": "Av. Augusto de Lima, 744 - Centro, Belo Horizonte - MG",
+      "visitacao": "Muito Alta",
+      "melhorPeriodo": "Durante todo o ano, especialmente nos fins de semana e feriados",
+      "patrimonio": "Reconhecido como um dos mais importantes patrimônios culturais e gastronômicos de Belo Horizonte",
+      "curiosidade": "O Mercado Central possui mais de 400 lojas e já foi eleito diversas vezes como um dos melhores mercados municipais do Brasil.",
+      "destaque": true,
+      "imagemPrincipal": "./assets/imagens/mercado/mercadovelho3.jpg",
+      "latitude": -19.9229,
+      "longitude": -43.9457,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Corredores Tradicionais",
+          "imagem": "./assets/imagens/mercado/mercadovelho.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Bar da Lora",
+          "imagem": "./assets/imagens/mercado/mercadovelho2.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Frutas e Produtos Regionais",
+          "imagem": "./assets/imagens/mercado/mercadovelho4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nome": "Lagoa da Pampulha",
+      "descricao": "Um dos maiores cartões-postais de Belo Horizonte e Patrimônio Cultural da Humanidade.",
+      "conteudo": "A Lagoa da Pampulha é um dos principais símbolos de Belo Horizonte. Projetada na década de 1940, reúne importantes obras arquitetônicas de Oscar Niemeyer, jardins de Roberto Burle Marx e painéis de Cândido Portinari. O conjunto atrai turistas, praticantes de esportes e amantes da arquitetura de diversas partes do mundo.",
+      "categoria": "Patrimônio Cultural",
+      "bairro": "Pampulha",
+      "endereco": "Região da Pampulha, Belo Horizonte - MG",
+      "visitacao": "Muito Alta",
+      "melhorPeriodo": "Entre abril e setembro, quando as chuvas são menos frequentes e o clima favorece passeios ao ar livre.",
+      "patrimonio": "Reconhecida pela UNESCO como Patrimônio Cultural da Humanidade desde 2016.",
+      "curiosidade": "O Conjunto Arquitetônico da Pampulha foi uma das primeiras grandes obras do arquiteto Oscar Niemeyer e ajudou a projetar seu trabalho internacionalmente.",
+      "destaque": true,
+      "imagemPrincipal": "./assets/imagens/lagoa/lgpampulha3.jpg",
+      "latitude": -19.8591,
+      "longitude": -43.9794,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Vista do alto da Pampulha",
+          "imagem": "./assets/imagens/lagoa/lgpampulha.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Pôr do sol na Lagoa da Pampulha",
+          "imagem": "./assets/imagens/lagoa/lgpampulha2.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Monumento de Iemanjá",
+          "imagem": "./assets/imagens/lagoa/lgpampulha5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "nome": "Mineirão",
+      "descricao": "O maior estádio de Minas Gerais e um dos mais importantes do Brasil.",
+      "conteudo": "Inaugurado em 1965, o Estádio Governador Magalhães Pinto, conhecido popularmente como Mineirão, é um dos principais símbolos esportivos de Minas Gerais. Além de receber partidas de futebol, o estádio sedia grandes eventos culturais, shows nacionais e internacionais e possui um museu dedicado à história do esporte.",
+      "categoria": "Esporte e Entretenimento",
+      "bairro": "Pampulha",
+      "endereco": "Av. Antônio Abrahão Caram, 1001 - São José, Belo Horizonte - MG",
+      "visitacao": "Muito Alta",
+      "melhorPeriodo": "Durante campeonatos, eventos esportivos e grandes shows ao longo do ano.",
+      "patrimonio": "Integra o Conjunto Arquitetônico da Pampulha, área reconhecida mundialmente pela UNESCO.",
+      "curiosidade": "Foi uma das sedes da Copa do Mundo FIFA de 2014 e recebeu partidas históricas do futebol brasileiro e internacional.",
+      "destaque": true,
+      "imagemPrincipal": "./assets/imagens/mineirao/mineirao.jpg",
+      "latitude": -19.8659,
+      "longitude": -43.971,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Esplanada e o esporte do Mineiro",
+          "imagem": "./assets/imagens/mineirao/mineirao2.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Grandes shows",
+          "imagem": "./assets/imagens/mineirao/mineirao4.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "A casa do Cruzeiro",
+          "imagem": "./assets/imagens/mineirao/mineirao3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "nome": "Parque Municipal Américo Renné Giannetti",
+      "descricao": "A principal área verde do centro de Belo Horizonte.",
+      "conteudo": "Inaugurado em 1897 juntamente com a cidade de Belo Horizonte, o Parque Municipal Américo Renné Giannetti é um dos espaços públicos mais tradicionais da capital mineira. O parque oferece lagoas, jardins, pistas para caminhada, equipamentos culturais, áreas de lazer e contato direto com a natureza em plena região central da cidade.",
+      "categoria": "Natureza e Lazer",
+      "bairro": "Centro",
+      "endereco": "Av. Afonso Pena, 1377 - Centro, Belo Horizonte - MG",
+      "visitacao": "Alta",
+      "melhorPeriodo": "Durante a primavera e o inverno, quando o clima é mais agradável para atividades ao ar livre.",
+      "patrimonio": "Área histórica integrante do projeto original de construção de Belo Horizonte e importante patrimônio paisagístico da cidade.",
+      "curiosidade": "O parque foi planejado pelo paisagista francês Paul Villon e acompanha a cidade desde sua inauguração em 1897.",
+      "destaque": false,
+      "imagemPrincipal": "./assets/imagens/parque/parque4.jpg",
+      "latitude": -19.9224,
+      "longitude": -43.9348,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "O Parque das Crianças",
+          "imagem": "./assets/imagens/parque/parque2.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Coreto",
+          "imagem": "./assets/imagens/parque/parque3.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Trenzinho do Parque Municipal",
+          "imagem": "./assets/imagens/parque/parque5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "nome": "Mercado Novo",
+      "descricao": "Um dos principais polos gastronômicos, culturais e criativos de Belo Horizonte.",
+      "conteudo": "Fundado em 1963 e revitalizado recentemente, o Mercado Novo tornou-se um importante centro de gastronomia, cultura, empreendedorismo e economia criativa. O espaço reúne bares, cafeterias, restaurantes, lojas artesanais e eventos culturais que atraem moradores e turistas em busca de experiências autênticas da capital mineira.",
+      "categoria": "Gastronomia e Cultura",
+      "bairro": "Centro",
+      "endereco": "Av. Olegário Maciel, 742 - Centro, Belo Horizonte - MG",
+      "visitacao": "Alta",
+      "melhorPeriodo": "Fins de semana, especialmente à noite e durante eventos culturais.",
+      "patrimonio": "Importante espaço de revitalização urbana e referência na economia criativa de Belo Horizonte.",
+      "curiosidade": "O mercado permaneceu parcialmente ocupado por décadas e ganhou nova vida a partir de projetos independentes que transformaram o local em um dos pontos mais visitados da cidade.",
+      "destaque": false,
+      "imagemPrincipal": "./assets/imagens/mercadonovo/mercadonv.jpg",
+      "latitude": -19.9184,
+      "longitude": -43.9427,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Onde o encontro acontece",
+          "imagem": "./assets/imagens/mercadonovo/mercadonv3.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "O fervo dos Belo-horizontinos",
+          "imagem": "./assets/imagens/mercadonovo/mercadonv4.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Corredores da Gastronomia",
+          "imagem": "./assets/imagens/mercadonovo/mercadonv5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "nome": "Feira Hippie",
+      "descricao": "A maior feira de artesanato da América Latina.",
+      "conteudo": "Realizada todos os domingos na Avenida Afonso Pena, a Feira de Arte, Artesanato e Produtores de Variedades de Belo Horizonte, popularmente conhecida como Feira Hippie, reúne milhares de expositores e visitantes. O local é referência para a compra de artesanato, vestuário, decoração, gastronomia e produtos típicos de Minas Gerais.",
+      "categoria": "Artesanato e Cultura",
+      "bairro": "Centro",
+      "endereco": "Avenida Afonso Pena, Centro, Belo Horizonte - MG",
+      "visitacao": "Muito Alta",
+      "melhorPeriodo": "Domingos pela manhã, quando a feira está em pleno funcionamento.",
+      "patrimonio": "Importante patrimônio cultural e econômico da cidade, promovendo o trabalho de artesãos mineiros há décadas.",
+      "curiosidade": "A feira surgiu na década de 1960 na Praça da Liberdade e posteriormente foi transferida para a Avenida Afonso Pena devido ao grande crescimento do público e dos expositores.",
+      "destaque": false,
+      "imagemPrincipal": "./assets/imagens/feira/feirahippie.jpg",
+      "latitude": -19.9214,
+      "longitude": -43.9355,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Artesanato Mineiro",
+          "imagem": "./assets/imagens/feira/feirahippie4.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Barracas da Feira",
+          "imagem": "./assets/imagens/feira/feirahippie3.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Variedade de Comidas",
+          "imagem": "./assets/imagens/feira/feirahippie5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "nome": "Mirante das Mangabeiras",
+      "descricao": "Um dos pontos mais tradicionais para contemplar Belo Horizonte do alto.",
+      "conteudo": "Localizado na região da Serra do Curral, o Mirante das Mangabeiras é um dos principais cartões-postais de Belo Horizonte. O espaço oferece uma vista panorâmica privilegiada da cidade, permitindo observar a área central, a região da Pampulha e diversos bairros da capital mineira. É um dos destinos mais procurados para fotografias e contemplação da paisagem urbana.",
+      "categoria": "Natureza e Turismo",
+      "bairro": "Mangabeiras",
+      "endereco": "Parque das Mangabeiras, Belo Horizonte - MG",
+      "visitacao": "Alta",
+      "melhorPeriodo": "Final da tarde e pôr do sol, especialmente entre abril e setembro.",
+      "patrimonio": "Integra a região da Serra do Curral, importante marco natural e paisagístico de Belo Horizonte.",
+      "curiosidade": "O mirante oferece uma das vistas mais famosas da capital mineira e é um dos locais preferidos para registrar o pôr do sol sobre a cidade.",
+      "destaque": false,
+      "imagemPrincipal": "./assets/imagens/mangabeiras/mmangabeiras4.jpg",
+      "latitude": -19.9523,
+      "longitude": -43.9153,
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Vista Panorâmica da Cidade",
+          "imagem": "./assets/imagens/mangabeiras/mmangabeiras2.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Pôr do Sol no Mirante",
+          "imagem": "./assets/imagens/mangabeiras/mmangabeiras3.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Encontre Lugares",
+          "imagem": "./assets/imagens/mangabeiras/mmangabeiras.jpg"
+        }
+      ]
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador",
+      "email": "admin@meubh.com",
+      "admin": true
+    },
+    {
+      "id": "2",
+      "login": "michael",
+      "senha": "123",
+      "nome": "Michael de Oliveira Faria",
+      "email": "michael@email.com",
+      "admin": false
+    },
+    {
+      "nome": "Silvania Faria",
+      "email": "silvania.ofari@gmail.com",
+      "login": "Sil.Faria",
+      "senha": "1234",
+      "admin": false,
+      "id": "z0oE58CuHh8"
+    }
+  ],
+  "favoritos": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

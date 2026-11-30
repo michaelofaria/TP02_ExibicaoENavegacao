@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Meu BH</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <main>
+        <section>
+
+            <h1>Entrar</h1>
+
+            <p>
+                Acesse sua conta para aproveitar todas as funcionalidades
+                do Meu BH.
+            </p>
+
+            <form id="formLogin">
+
+                <div>
+                    <label for="login">Usuário</label>
+
+                    <input
+                        type="text"
+                        id="login"
+                        name="login"
+                        placeholder="Digite seu usuário"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="senha">Senha</label>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        placeholder="Digite sua senha"
+                        required
+                    >
+                </div>
+
+                <button type="submit">Entrar</button>
+
+            </form>
+
+            <p id="mensagem"></p>
+
+            <p>
+                Ainda não possui uma conta?
+                <a href="cadastro_usuario.html">Cadastre-se</a>
+            </p>
+
+            <p>
+                <a href="index.html">Voltar para a página inicial</a>
+            </p>
+
+        </section>
+    </main>
+
+    <script src="../scripts/login.js"></script>
+
+</body>
+</html>

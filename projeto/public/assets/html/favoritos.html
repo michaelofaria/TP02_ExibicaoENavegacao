@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meus Favoritos | Meu BH</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Meu Belo Horizonte
+            </a>
+
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">
+                    Página inicial
+                </a>
+
+                <a class="nav-link" href="#" id="btnSair">
+                    Sair
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO -->
+    <main class="container mt-5 mb-5">
+
+        <h1 class="text-center mb-3 fw-bold">
+            Meus lugares favoritos
+        </h1>
+
+        <p class="text-center mb-5">
+            Aqui você encontra os lugares de Belo Horizonte
+            que escolheu guardar.
+        </p>
+
+        <div id="mensagem" class="text-center mb-4"></div>
+
+        <div id="lista-favoritos" class="row g-4">
+            <!-- Os favoritos serão carregados pelo JavaScript -->
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container text-center">
+            <h5>Meu Belo Horizonte</h5>
+
+            <p>História • Cultura • Pessoas • Lugares</p>
+
+            <p>© 2026 • Michael Faria</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../scripts/favoritos.js"></script>
+
+</body>
+</html>
