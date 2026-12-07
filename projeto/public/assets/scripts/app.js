@@ -1,4 +1,3 @@
-
 const API_URL = "http://localhost:3000/lugares";
 const API_FAVORITOS = "http://localhost:3000/favoritos";
 
@@ -543,18 +542,18 @@ function configurarPesquisa() {
 async function renderMapa() {
 
     const containerMapa =
-        document.getElementById(
-            "mapa-turistico"
-        );
+        document.getElementById("mapa-turistico");
 
     if (!containerMapa) return;
 
-    const lugares =
-        await carregarLugares();
+    if (typeof L === "undefined") {
+        console.error("Leaflet não foi carregado.");
+        return;
+    }
 
-    const mapa = L.map(
-        "mapa-turistico"
-    ).setView(
+    const lugares = await carregarLugares();
+
+    const mapa = L.map("mapa-turistico").setView(
         [-19.9208, -43.9378],
         12
     );
@@ -562,44 +561,59 @@ async function renderMapa() {
     L.tileLayer(
         "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
         {
-            attribution:
-                "&copy; OpenStreetMap"
+            attribution: "&copy; OpenStreetMap"
         }
     ).addTo(mapa);
 
     lugares.forEach(lugar => {
 
         if (
-            lugar.latitude &&
-            lugar.longitude
+            lugar.latitude != null &&
+            lugar.longitude != null
         ) {
 
-            const marcador =
-                L.marker([
-                    lugar.latitude,
-                    lugar.longitude
-                ]).addTo(mapa);
+            const marcador = L.marker([
+                lugar.latitude,
+                lugar.longitude
+            ]).addTo(mapa);
 
             marcador.bindPopup(`
-
-                <strong>
-                    ${lugar.nome}
-                </strong>
-
+                <strong>${lugar.nome}</strong>
                 <br>
-
                 ${lugar.categoria}
-
                 <br><br>
-
                 <a href="detalhes.html?id=${lugar.id}">
                     Ver detalhes
                 </a>
-
             `);
 
         }
 
+    });
+
+    // Corrige a dimensão inicial do mapa
+    requestAnimationFrame(() => {
+        mapa.invalidateSize();
+    });
+
+    setTimeout(() => {
+        mapa.invalidateSize();
+    }, 500);
+
+    // Observa alterações reais no tamanho do espaço do mapa
+    const observadorMapa = new ResizeObserver(() => {
+        requestAnimationFrame(() => {
+            mapa.invalidateSize({ pan: false });
+        });
+    });
+
+    observadorMapa.observe(containerMapa);
+
+    // Atualiza após mudanças no tamanho da janela
+    window.addEventListener("resize", () => {
+        setTimeout(() => {
+            mapa.invalidateSize({ pan: false });
+        }, 200);
     });
 
 }

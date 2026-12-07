@@ -1,71 +1,54 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Detalhes do Local</title>
+    <title>Detalhes do Local | Meu Belo Horizonte</title>
 
     <!-- Bootstrap -->
-
     <link
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
         rel="stylesheet">
 
     <!-- CSS -->
-
     <link rel="stylesheet" href="../css/styles.css">
-
 </head>
-
 
 <body>
 
-    <!-- ==========================
-         CABEÇALHO
-    =========================== -->
-
+    <!-- CABEÇALHO -->
     <nav class="navbar navbar-expand-lg navbar-dark">
 
         <div class="container">
 
-            <a
-                class="navbar-brand fw-bold"
-                href="index.html">
-
+            <a class="navbar-brand fw-bold" href="index.html">
                 Meu Belo Horizonte
-
             </a>
 
             <button
                 class="navbar-toggler"
                 type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#menuPrincipal">
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menu">
 
-                <span class="navbar-toggler-icon">
-                </span>
+                <span class="navbar-toggler-icon"></span>
 
             </button>
 
-            <div
-                class="collapse navbar-collapse"
-                id="menuPrincipal">
+            <div class="collapse navbar-collapse" id="menuPrincipal">
 
                 <ul class="navbar-nav ms-auto">
 
                     <li class="nav-item">
-
-                        <a
-                            class="nav-link"
-                            href="index.html">
-
+                        <a class="nav-link" href="index.html">
                             Início
-
                         </a>
-
                     </li>
 
                 </ul>
@@ -76,123 +59,90 @@
 
     </nav>
 
+    <!-- LOGO E BANNER -->
+    <section class="detalhe-topo">
 
-    <!-- ==========================
-         Logo e Banner
-    =========================== -->
+        <div class="container">
 
-<section class="detalhe-topo">
+            <div class="row align-items-center">
 
-    <div class="container">
+                <div class="col-md-3 text-center">
 
-        <div class="row align-items-center">
+                    <img
+                        src="../../../imagens/logo/Logo.png"
+                        alt="Logo Meu Belo Horizonte"
+                        class="img-fluid">
 
-            <div class="col-md-3 text-center">
+                </div>
 
-                <img src="../../imagens/logo/Logo.png" alt="Meu Belo Horizonte">
+                <div class="col-md-9">
 
-            </div>
+                    <h1 id="titulo-detalhe">
+                        Belo Horizonte
+                    </h1>
 
-            <div class="col-md-9">
+                    <p id="subtitulo-detalhe" class="lead">
+                        Descubra os principais pontos turísticos da capital mineira.
+                    </p>
 
-                <h1 id="titulo-detalhe">
-
-                    Belo Horizonte
-
-                </h1>
-
-                <p
-                    id="subtitulo-detalhe"
-                    class="lead">
-
-                    Descubra os principais pontos turísticos da capital mineira.
-
-                </p>
+                </div>
 
             </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
-
-    <!-- ==========================
-         DETALHES DO LOCAL
-    =========================== -->
-
+    <!-- DETALHES DO LOCAL -->
     <main class="container my-5">
 
         <section id="product-details">
 
-            <!-- app.js -->
+            <!-- Informações carregadas pelo JavaScript -->
 
         </section>
 
-        <!-- ==========================
-             GALERIA
-        =========================== -->
-
+        <!-- GALERIA DE FOTOS -->
         <section class="mt-5">
 
             <h2 class="text-center mb-4">
-
                 Fotos Relacionadas
-
             </h2>
 
             <div
                 id="galeria-fotos"
                 class="row g-4">
 
-                <!-- app.js -->
+                <!-- Imagens carregadas pelo JavaScript -->
 
             </div>
 
         </section>
 
-        <!-- ==========================
-             VOLTAR
-        =========================== -->
-
+        <!-- VOLTAR -->
         <div class="text-center mt-5">
 
-            <a
-                href="index.html"
-                class="btn btn-primary">
-
+            <a href="index.html" class="btn btn-primary">
                 Voltar para a Página Inicial
-
             </a>
 
         </div>
 
     </main>
 
-    <!-- ==========================
-         RODAPÉ
-    =========================== -->
-
+    <!-- RODAPÉ -->
     <footer class="text-center p-4">
 
         <div class="container">
 
-            <h5>
-
-                Meu Belo Horizonte
-
-            </h5>
+            <h5>Meu Belo Horizonte</h5>
 
             <p>
-
                 História • Cultura • Pessoas • Lugares
-
             </p>
 
             <p>
-
                 © 2026 Michael Faria
-
             </p>
 
         </div>
@@ -200,13 +150,11 @@
     </footer>
 
     <!-- Bootstrap -->
-
     <script
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
     </script>
 
-    <!-- App -->
-
+    <!-- Aplicação -->
     <script src="../scripts/app.js"></script>
 
 </body>

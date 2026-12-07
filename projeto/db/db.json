@@ -13,24 +13,24 @@
       "patrimonio": "Conjunto arquitetônico e paisagístico tombado pelo patrimônio histórico de Minas Gerais",
       "curiosidade": "A praça foi inaugurada juntamente com Belo Horizonte em 1897 e durante décadas abrigou a sede do Governo de Minas Gerais.",
       "destaque": true,
-      "imagemPrincipal": "./assets/imagens/praca/pcliberdade3.jpg",
+      "imagemPrincipal": "../../imagens/praca/pcliberdade.jpg",
       "latitude": -19.9325,
       "longitude": -43.9378,
       "fotos": [
         {
           "id": 1,
           "titulo": "Palácio da Liberdade",
-          "imagem": "./assets/imagens/praca/pc.png"
+          "imagem": "../../imagens/praca/PC.png"
         },
         {
           "id": 2,
           "titulo": "Ypê Roxo e o Edifício Niemeyer",
-          "imagem": "./assets/imagens/praca/pcliberdade4.jpg"
+          "imagem": "../../imagens/praca/pcliberdade4.jpg"
         },
         {
           "id": 3,
           "titulo": "Alameda de Palmeiras Imperiais",
-          "imagem": "./assets/imagens/praca/pcliberdade2.jpg"
+          "imagem": "../../imagens/praca/pcliberdade2.jpg"
         }
       ]
     },
@@ -47,24 +47,24 @@
       "patrimonio": "Reconhecido como um dos mais importantes patrimônios culturais e gastronômicos de Belo Horizonte",
       "curiosidade": "O Mercado Central possui mais de 400 lojas e já foi eleito diversas vezes como um dos melhores mercados municipais do Brasil.",
       "destaque": true,
-      "imagemPrincipal": "./assets/imagens/mercado/mercadovelho3.jpg",
+      "imagemPrincipal": "../../imagens/mercado/mercadovelho3.jpg",
       "latitude": -19.9229,
       "longitude": -43.9457,
       "fotos": [
         {
           "id": 1,
           "titulo": "Corredores Tradicionais",
-          "imagem": "./assets/imagens/mercado/mercadovelho.jpg"
+          "imagem": "../../imagens/mercado/mercadovelho.jpg"
         },
         {
           "id": 2,
           "titulo": "Bar da Lora",
-          "imagem": "./assets/imagens/mercado/mercadovelho2.jpg"
+          "imagem": "../../imagens/mercado/mercadovelho2.jpg"
         },
         {
           "id": 3,
           "titulo": "Frutas e Produtos Regionais",
-          "imagem": "./assets/imagens/mercado/mercadovelho4.jpg"
+          "imagem": "../../imagens/mercado/mercadovelho4.jpg"
         }
       ]
     },
@@ -81,24 +81,24 @@
       "patrimonio": "Reconhecida pela UNESCO como Patrimônio Cultural da Humanidade desde 2016.",
       "curiosidade": "O Conjunto Arquitetônico da Pampulha foi uma das primeiras grandes obras do arquiteto Oscar Niemeyer e ajudou a projetar seu trabalho internacionalmente.",
       "destaque": true,
-      "imagemPrincipal": "./assets/imagens/lagoa/lgpampulha3.jpg",
+      "imagemPrincipal": "../../imagens/lagoa/lgpampulha3.jpg",
       "latitude": -19.8591,
       "longitude": -43.9794,
       "fotos": [
         {
           "id": 1,
           "titulo": "Vista do alto da Pampulha",
-          "imagem": "./assets/imagens/lagoa/lgpampulha.jpg"
+          "imagem": "../../imagens/lagoa/lgpampulha.jpg"
         },
         {
           "id": 2,
           "titulo": "Pôr do sol na Lagoa da Pampulha",
-          "imagem": "./assets/imagens/lagoa/lgpampulha2.jpg"
+          "imagem": "../../imagens/lagoa/lgpampulha2.jpg"
         },
         {
           "id": 3,
           "titulo": "Monumento de Iemanjá",
-          "imagem": "./assets/imagens/lagoa/lgpampulha5.jpg"
+          "imagem": "../../imagens/lagoa/lgpampulha5.jpg"
         }
       ]
     },
@@ -115,24 +115,24 @@
       "patrimonio": "Integra o Conjunto Arquitetônico da Pampulha, área reconhecida mundialmente pela UNESCO.",
       "curiosidade": "Foi uma das sedes da Copa do Mundo FIFA de 2014 e recebeu partidas históricas do futebol brasileiro e internacional.",
       "destaque": true,
-      "imagemPrincipal": "./assets/imagens/mineirao/mineirao.jpg",
+      "imagemPrincipal": "../../imagens/mineirao/mineirao.jpg",
       "latitude": -19.8659,
       "longitude": -43.971,
       "fotos": [
         {
           "id": 1,
           "titulo": "Esplanada e o esporte do Mineiro",
-          "imagem": "./assets/imagens/mineirao/mineirao2.jpg"
+          "imagem": "../../imagens/mineirao/mineirao2.jpg"
         },
         {
           "id": 2,
           "titulo": "Grandes shows",
-          "imagem": "./assets/imagens/mineirao/mineirao4.jpg"
+          "imagem": "../../imagens/mineirao/mineirao4.jpg"
         },
         {
           "id": 3,
           "titulo": "A casa do Cruzeiro",
-          "imagem": "./assets/imagens/mineirao/mineirao3.jpg"
+          "imagem": "../../imagens/mineirao/mineirao3.jpg"
         }
       ]
     },
@@ -149,24 +149,24 @@
       "patrimonio": "Área histórica integrante do projeto original de construção de Belo Horizonte e importante patrimônio paisagístico da cidade.",
       "curiosidade": "O parque foi planejado pelo paisagista francês Paul Villon e acompanha a cidade desde sua inauguração em 1897.",
       "destaque": false,
-      "imagemPrincipal": "./assets/imagens/parque/parque4.jpg",
+      "imagemPrincipal": "../../imagens/parque/parque4.jpg",
       "latitude": -19.9224,
       "longitude": -43.9348,
       "fotos": [
         {
           "id": 1,
           "titulo": "O Parque das Crianças",
-          "imagem": "./assets/imagens/parque/parque2.jpg"
+          "imagem": "../../imagens/parque/parque2.jpg"
         },
         {
           "id": 2,
           "titulo": "Coreto",
-          "imagem": "./assets/imagens/parque/parque3.jpg"
+          "imagem": "../../imagens/parque/parque3.jpg"
         },
         {
           "id": 3,
           "titulo": "Trenzinho do Parque Municipal",
-          "imagem": "./assets/imagens/parque/parque5.jpg"
+          "imagem": "../../imagens/parque/parque5.jpg"
         }
       ]
     },
@@ -177,12 +177,12 @@
       "endereco": "Av. Olegário Maciel, 742 - Centro, Belo Horizonte - MG",
       "descricao": "Um dos principais polos gastronômicos, culturais e criativos de Belo Horizonte.",
       "conteudo": "Fundado em 1963 e revitalizado recentemente, o Mercado Novo tornou-se um importante centro de gastronomia, cultura, empreendedorismo e economia criativa. O espaço reúne bares, cafeterias, restaurantes, lojas artesanais e eventos culturais que atraem moradores e turistas em busca de experiências autênticas da capital mineira.",
-      "imagemPrincipal": "./assets/imagens/mercadonovo/mercadonv.jpg",
+      "imagemPrincipal": "../../imagens/mercadonovo/mercadonv.jpg",
       "fotos": [
         {
           "id": 1,
           "titulo": "Mercado Novo",
-          "imagem": "./assets/imagens/mercadonovo/mercadonv.jpg"
+          "imagem": "../../imagens/mercadonovo/mercadonv.jpg"
         }
       ],
       "visitacao": "Alta",
@@ -207,24 +207,24 @@
       "patrimonio": "Importante patrimônio cultural e econômico da cidade, promovendo o trabalho de artesãos mineiros há décadas.",
       "curiosidade": "A feira surgiu na década de 1960 na Praça da Liberdade e posteriormente foi transferida para a Avenida Afonso Pena devido ao grande crescimento do público e dos expositores.",
       "destaque": false,
-      "imagemPrincipal": "./assets/imagens/feira/feirahippie.jpg",
+      "imagemPrincipal": "../../imagens/feira/feirahippie.jpg",
       "latitude": -19.9214,
       "longitude": -43.9355,
       "fotos": [
         {
           "id": 1,
           "titulo": "Artesanato Mineiro",
-          "imagem": "./assets/imagens/feira/feirahippie4.jpg"
+          "imagem": "../../imagens/feira/feirahippie4.jpg"
         },
         {
           "id": 2,
           "titulo": "Barracas da Feira",
-          "imagem": "./assets/imagens/feira/feirahippie3.jpg"
+          "imagem": "../../imagens/feira/feirahippie3.jpg"
         },
         {
           "id": 3,
           "titulo": "Variedade de Comidas",
-          "imagem": "./assets/imagens/feira/feirahippie5.jpg"
+          "imagem": "../../imagens/feira/feirahippie5.jpg"
         }
       ]
     },
@@ -241,24 +241,24 @@
       "patrimonio": "Integra a região da Serra do Curral, importante marco natural e paisagístico de Belo Horizonte.",
       "curiosidade": "O mirante oferece uma das vistas mais famosas da capital mineira e é um dos locais preferidos para registrar o pôr do sol sobre a cidade.",
       "destaque": false,
-      "imagemPrincipal": "./assets/imagens/mangabeiras/mmangabeiras4.jpg",
+      "imagemPrincipal": "../../imagens/mangabeiras/mmangabeiras4.jpg",
       "latitude": -19.9523,
       "longitude": -43.9153,
       "fotos": [
         {
           "id": 1,
           "titulo": "Vista Panorâmica da Cidade",
-          "imagem": "./assets/imagens/mangabeiras/mmangabeiras2.jpg"
+          "imagem": "../../imagens/mangabeiras/mmangabeiras2.jpg"
         },
         {
           "id": 2,
           "titulo": "Pôr do Sol no Mirante",
-          "imagem": "./assets/imagens/mangabeiras/mmangabeiras3.jpg"
+          "imagem": "../../imagens/mangabeiras/mmangabeiras3.jpg"
         },
         {
           "id": 3,
           "titulo": "Encontre Lugares",
-          "imagem": "./assets/imagens/mangabeiras/mmangabeiras.jpg"
+          "imagem": "../../imagens/mangabeiras/mmangabeiras.jpg"
         }
       ]
     },
@@ -283,7 +283,7 @@
       "curiosidade": "Foi construído em 1956 com quase 12 metros de altura (11,8 m de alvenaria) e apesar de parecer maciço e ter 11,8 m de altura (com 13,5 m de ponta a ponta nos braços), a estrutura interna é oca e sustentada por colunas de concreto.",
       "latitude": -19.9767,
       "longitude": -43.9989,
-      "destaque": true,
+      "destaque": false,
       "id": "9CmacPGIOuo"
     },
     {
@@ -307,7 +307,7 @@
       "curiosidade": "Principais curiosidades\n\n• Em dois municípios: O complexo fica entre Confins (63%) e Lagoa Santa (37%), a cerca de 40 km do centro de Belo Horizonte.\n• Pista antes do terminal: A pista foi inaugurada em 1982 e teve o primeiro voo comercial da VASP em novembro daquele ano, enquanto o terminal só abriu em 1984.\n• Homenagem a Tancredo Neves: Recebeu oficialmente o nome do ex-presidente mineiro em 1986.\n• Pista longa: Conta com uma pista principal de 3.600 metros de extensão por 45 metros de largura.\n• Movimento: Registrou cerca de 13,3 milhões de passageiros em 2025, conectando Minas a dezenas de destinos nacionais e internacionais",
       "latitude": -19.6357,
       "longitude": -43.9669,
-      "destaque": true,
+      "destaque": false,
       "id": "VTwJLzfJLOk"
     }
   ],
@@ -342,6 +342,11 @@
       "usuarioId": "2",
       "lugarId": "2",
       "id": "ZjBD073ICFw"
+    },
+    {
+      "usuarioId": "1",
+      "lugarId": "1",
+      "id": "LBpNtXgINeA"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
