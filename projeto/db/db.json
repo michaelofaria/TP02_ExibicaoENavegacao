@@ -171,38 +171,28 @@
       ]
     },
     {
-      "id": "6",
       "nome": "Mercado Novo",
-      "descricao": "Um dos principais polos gastronômicos, culturais e criativos de Belo Horizonte.",
-      "conteudo": "Fundado em 1963 e revitalizado recentemente, o Mercado Novo tornou-se um importante centro de gastronomia, cultura, empreendedorismo e economia criativa. O espaço reúne bares, cafeterias, restaurantes, lojas artesanais e eventos culturais que atraem moradores e turistas em busca de experiências autênticas da capital mineira.",
       "categoria": "Gastronomia e Cultura",
       "bairro": "Centro",
       "endereco": "Av. Olegário Maciel, 742 - Centro, Belo Horizonte - MG",
+      "descricao": "Um dos principais polos gastronômicos, culturais e criativos de Belo Horizonte.",
+      "conteudo": "Fundado em 1963 e revitalizado recentemente, o Mercado Novo tornou-se um importante centro de gastronomia, cultura, empreendedorismo e economia criativa. O espaço reúne bares, cafeterias, restaurantes, lojas artesanais e eventos culturais que atraem moradores e turistas em busca de experiências autênticas da capital mineira.",
+      "imagemPrincipal": "./assets/imagens/mercadonovo/mercadonv.jpg",
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Mercado Novo",
+          "imagem": "./assets/imagens/mercadonovo/mercadonv.jpg"
+        }
+      ],
       "visitacao": "Alta",
       "melhorPeriodo": "Fins de semana, especialmente à noite e durante eventos culturais.",
       "patrimonio": "Importante espaço de revitalização urbana e referência na economia criativa de Belo Horizonte.",
       "curiosidade": "O mercado permaneceu parcialmente ocupado por décadas e ganhou nova vida a partir de projetos independentes que transformaram o local em um dos pontos mais visitados da cidade.",
-      "destaque": false,
-      "imagemPrincipal": "./assets/imagens/mercadonovo/mercadonv.jpg",
       "latitude": -19.9184,
       "longitude": -43.9427,
-      "fotos": [
-        {
-          "id": 1,
-          "titulo": "Onde o encontro acontece",
-          "imagem": "./assets/imagens/mercadonovo/mercadonv3.jpg"
-        },
-        {
-          "id": 2,
-          "titulo": "O fervo dos Belo-horizontinos",
-          "imagem": "./assets/imagens/mercadonovo/mercadonv4.jpg"
-        },
-        {
-          "id": 3,
-          "titulo": "Corredores da Gastronomia",
-          "imagem": "./assets/imagens/mercadonovo/mercadonv5.jpg"
-        }
-      ]
+      "destaque": false,
+      "id": "6"
     },
     {
       "id": "7",
@@ -271,6 +261,54 @@
           "imagem": "./assets/imagens/mangabeiras/mmangabeiras.jpg"
         }
       ]
+    },
+    {
+      "nome": "Cristo Redentor - Barreiro",
+      "categoria": "Lugares",
+      "bairro": "Milionários",
+      "endereco": "Rua Dona Lalá Fernandes com Rua Mannes ( Praça Cristo Redentor)",
+      "descricao": "Avistado ao longe, o local é uma das melhores opções para quem quer apreciar o conjunto de bairros e serras do Barreiro.",
+      "conteudo": "A maior parte do território do Barreiro está em altitude superior a mil metros, o que favorece a apreciação de amplos horizontes. O destaque vai para a Praça do Cristo Redentor. O monumento foi construído em 1956, no alto do bairro Milionários. A obra, em sua parte de alvenaria, tem uma altura de 11,8 metros, sendo que a cabeça mede 1,8 m e o restante do corpo 10 m. Sua base ocupa uma área de 4 m². Possui uma altura de 1,2 m acima do nível da superfície e 2,0 m como alicerce, em concreto ciclópico.\n\n\nO comprimento total dos braços, compreendendo a distância entre a ponta do dedo médio e a outra extremidade, mede 13,5 m. Cada mão tem a extensão de 1,3 m. O corpo da estátua é sustentado por quatro colunas e os braços por vigas em duas colunas e seu interior é oco. O projeto da estátua foi realizado pelo engenheiro Mozar Moreira da Silva, os cálculos estruturais foram executados pelo engenheiro Domingos Baré e a parte de alvenaria pelo mestre de obras Raimundo Ribeiro. A estrutura foi construída no local sendo que as mão e a cabeça foram esculpidas por João Scuotto.\n\n\nAvistado ao longe, o local é uma das melhores opções para quem quer apreciar o conjunto de bairros e serras do Barreiro. A partir dele se tem ampla vista da grande cadeia de montanhas da região. Com arena, ampla área de convivência e localização privilegiada, a Praça do Cristo também é visitada por quem busca a prática de esportes e lazer, além de atividades culturais e religiosas.",
+      "imagemPrincipal": "CristoRedentor",
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Cristo Redentor - Barreiro",
+          "imagem": "CristoRedentor"
+        }
+      ],
+      "visitacao": "Alta",
+      "melhorPeriodo": "Entardecer",
+      "patrimonio": "Não",
+      "curiosidade": "Foi construído em 1956 com quase 12 metros de altura (11,8 m de alvenaria) e apesar de parecer maciço e ter 11,8 m de altura (com 13,5 m de ponta a ponta nos braços), a estrutura interna é oca e sustentada por colunas de concreto.",
+      "latitude": -19.9767,
+      "longitude": -43.9989,
+      "destaque": true,
+      "id": "9CmacPGIOuo"
+    },
+    {
+      "nome": "Aeroporto Internacional de Belo Horizonte – Confins (CNF)",
+      "categoria": "Aeroporto",
+      "bairro": "Confins",
+      "endereco": "LMG-800, Km 7.9, S/N - Rodoviario, Confins - MG, 33500-000",
+      "descricao": "O Aeroporto Internacional de Belo Horizonte/Confins – Tancredo Neves está localizado no município de Confins, em Minas Gerais, Brasil. É o sexto aeroporto mais movimentado do país e o principal terminal aéreo do estado, atendendo Belo Horizonte e sua Região Metropolitana.",
+      "conteudo": "No coração do Brasil e com as portas sempre abertas para oferecer a melhor experiência aeroportuária, somos um hub de conexões com o propósito de encurtar distâncias e conectar destinos. Por falar em destinos, hoje já são cerca de 70, entre nacionais e internacionais. Somos modernos, eficientes, sustentáveis, transformadores e premiados. Temos orgulho da nossa cultura e dos nossos valores inegociáveis: segurança, pioneirismo, mineiridade, praticidade e paixão.",
+      "imagemPrincipal": "Aeroporto",
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Aeroporto Internacional de Belo Horizonte – Confins (CNF)",
+          "imagem": "Aeroporto"
+        }
+      ],
+      "visitacao": "Muito Alta",
+      "melhorPeriodo": "Quarta",
+      "patrimonio": "Não",
+      "curiosidade": "Principais curiosidades\n\n• Em dois municípios: O complexo fica entre Confins (63%) e Lagoa Santa (37%), a cerca de 40 km do centro de Belo Horizonte.\n• Pista antes do terminal: A pista foi inaugurada em 1982 e teve o primeiro voo comercial da VASP em novembro daquele ano, enquanto o terminal só abriu em 1984.\n• Homenagem a Tancredo Neves: Recebeu oficialmente o nome do ex-presidente mineiro em 1986.\n• Pista longa: Conta com uma pista principal de 3.600 metros de extensão por 45 metros de largura.\n• Movimento: Registrou cerca de 13,3 milhões de passageiros em 2025, conectando Minas a dezenas de destinos nacionais e internacionais",
+      "latitude": -19.6357,
+      "longitude": -43.9669,
+      "destaque": true,
+      "id": "VTwJLzfJLOk"
     }
   ],
   "usuarios": [
@@ -299,6 +337,12 @@
       "id": "z0oE58CuHh8"
     }
   ],
-  "favoritos": [],
+  "favoritos": [
+    {
+      "usuarioId": "2",
+      "lugarId": "2",
+      "id": "ZjBD073ICFw"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

@@ -537,6 +537,77 @@ function configurarPesquisa() {
 }
 
 /* ==========================
+   MAPA TURÍSTICO
+========================== */
+
+async function renderMapa() {
+
+    const containerMapa =
+        document.getElementById(
+            "mapa-turistico"
+        );
+
+    if (!containerMapa) return;
+
+    const lugares =
+        await carregarLugares();
+
+    const mapa = L.map(
+        "mapa-turistico"
+    ).setView(
+        [-19.9208, -43.9378],
+        12
+    );
+
+    L.tileLayer(
+        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        {
+            attribution:
+                "&copy; OpenStreetMap"
+        }
+    ).addTo(mapa);
+
+    lugares.forEach(lugar => {
+
+        if (
+            lugar.latitude &&
+            lugar.longitude
+        ) {
+
+            const marcador =
+                L.marker([
+                    lugar.latitude,
+                    lugar.longitude
+                ]).addTo(mapa);
+
+            marcador.bindPopup(`
+
+                <strong>
+                    ${lugar.nome}
+                </strong>
+
+                <br>
+
+                ${lugar.categoria}
+
+                <br><br>
+
+                <a href="detalhes.html?id=${lugar.id}">
+                    Ver detalhes
+                </a>
+
+            `);
+
+        }
+
+    });
+
+}
+
+
+
+
+/* ==========================
    EXECUÇÃO
 ========================== */
 
@@ -545,3 +616,4 @@ renderCarousel();
 renderProducts();
 renderDetails();
 configurarPesquisa();
+renderMapa();
