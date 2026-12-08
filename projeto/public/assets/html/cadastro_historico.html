@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Lugar Histórico | Meu BH</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                Meu Belo Horizonte
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuHistorico"
+                aria-controls="menuHistorico" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuHistorico">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Página inicial</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cadastro_lugares.html">Cadastrar lugar</a>
+                    </li>
+                    <li class="nav-item dropdown" id="areaUsuarioHistorico">
+                        <!-- Preenchido pelo cadastro_historico.js -->
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FORMULÁRIO UNIFICADO -->
+    <main class="form-sistema-container">
+
+        <div class="form-sistema-card">
+            <h1 class="text-center fw-bold">Cadastrar lugar histórico</h1>
+            <p class="text-center subtitulo-form">
+                Ambiente dedicado à memória de Belo Horizonte (Ontem e Hoje). Área exclusiva para administradores.
+            </p>
+
+            <div id="mensagem" class="mb-4"></div>
+
+            <form id="formHistorico">
+                <div class="row g-3">
+
+                    <div class="col-md-8">
+                        <label for="nome" class="form-label">Nome do patrimônio / local histórico *</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Ex.: Praça Sete de Setembro" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="categoria" class="form-label">Categoria *</label>
+                        <select class="form-select" id="categoria" required>
+                            <option value="">Carregando categorias...</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="bairro" class="form-label">Bairro *</label>
+                        <input type="text" class="form-control" id="bairro" placeholder="Ex.: Centro" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="endereco" class="form-label">Endereço *</label>
+                        <input type="text" class="form-control" id="endereco" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="anoInauguracao" class="form-label">Ano de inauguração / construção *</label>
+                        <input type="number" class="form-control" id="anoInauguracao" placeholder="Ex.: 1922" min="1700" max="2026" required>
+                    </div>
+
+                    <div class="col-md-8">
+                        <label for="periodoHistorico" class="form-label">Período ou marco histórico *</label>
+                        <input type="text" class="form-control" id="periodoHistorico" placeholder="Ex.: Centenário da Independência do Brasil" required>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="descricao" class="form-label">Resumo histórico *</label>
+                        <textarea class="form-control" id="descricao" rows="3" required></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="contextoHistorico" class="form-label">Contexto histórico completo (Ontem e Hoje) *</label>
+                        <textarea class="form-control" id="contextoHistorico" rows="5" required></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="patrimonio" class="form-label">Situação de tombamento / patrimônio *</label>
+                        <input type="text" class="form-control" id="patrimonio" placeholder="Ex.: Bem tombado pelo Patrimônio Histórico de Belo Horizonte" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="imagemAntiga" class="form-label">Subir foto antiga (Ontem) *</label>
+                        <input type="file" class="form-control" id="imagemAntiga" accept="image/*">
+                        <img id="previewImagemAntiga" src="" alt="Prévia Ontem" class="img-thumbnail mt-2 d-none" style="max-height: 130px;">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="imagemAtual" class="form-label">Subir foto atual (Hoje) *</label>
+                        <input type="file" class="form-control" id="imagemAtual" accept="image/*">
+                        <img id="previewImagemAtual" src="" alt="Prévia Hoje" class="img-thumbnail mt-2 d-none" style="max-height: 130px;">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="imagemPrincipalHistorico" class="form-label">Qual foto será a principal? *</label>
+                        <select class="form-select" id="imagemPrincipalHistorico" required>
+                            <option value="antiga">Foto antiga (Ontem)</option>
+                            <option value="atual">Foto atual (Hoje)</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 form-acoes">
+                        <button type="submit" class="btn btn-primary w-100" id="btnSubmitHistorico">
+                            Cadastrar lugar histórico
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+
+            <hr class="my-5">
+
+            <h2 class="text-center mb-4">Lugares Históricos Cadastrados</h2>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Ano</th>
+                            <th>Categoria</th>
+                            <th>Bairro</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listaHistoricos"></tbody>
+                </table>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="index.html" class="btn btn-outline-primary">
+                    Voltar para a página inicial
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="text-center p-4">
+        <div class="container">
+            <h5>Meu Belo Horizonte</h5>
+            <p>História • Cultura • Pessoas • Lugares</p>
+            <p class="mb-0">© 2026 • Michael Faria</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts/cadastro_historico.js"></script>
+</body>
+
+</html>

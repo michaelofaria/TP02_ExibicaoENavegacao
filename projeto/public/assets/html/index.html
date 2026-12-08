@@ -2,26 +2,18 @@
 <html lang="pt-BR">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>BH</title>
+    <title>Meu Belo Horizonte | BH</title>
 
     <!-- Bootstrap -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
-        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet"
-        href="../css/styles.css">
+    <link rel="stylesheet" href="../css/styles.css">
 
-    <!-- MAPA -->
-    <link
-        rel="stylesheet"
-        href="https://unpkg.com/leaflet/dist/leaflet.css"/>
-
+    <!-- MAPA (Leaflet) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 </head>
 
 <body>
@@ -29,526 +21,240 @@
     <!-- ==========================
          CABEÇALHO
     =========================== -->
-
     <nav class="navbar navbar-expand-lg navbar-dark">
-
         <div class="container">
-
-            <a class="navbar-brand fw-bold"
-                href="index.html">
-
+            <a class="navbar-brand fw-bold" href="index.html">
                 Meu Belo Horizonte
-
             </a>
 
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menuPrincipal">
-
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
                 <span class="navbar-toggler-icon"></span>
-
             </button>
 
-            <div
-                class="collapse navbar-collapse"
-                id="menuPrincipal">
-
-                <ul class="navbar-nav ms-auto">
-
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item">
-                        <a class="nav-link"
-                            href="#destaques">
-                            Destaques
-                        </a>
+                        <a class="nav-link" href="#destaques">Destaques</a>
                     </li>
-
                     <li class="nav-item">
-                        <a class="nav-link"
-                            href="#lugares">
-                            Lugares
-                        </a>
-                    
+                        <a class="nav-link" href="#lugares">Lugares</a>
                     </li>
-
                     <li class="nav-item">
-                        <a class="nav-link"
-                            href="#ontem-hoje">
-                            História
-                        </a>
+                        <a class="nav-link" href="#ontem-hoje">História</a>
                     </li>
-
                     <li class="nav-item">
-                        <a class="nav-link"
-                            href="#autor">
-                            Sobre
-                        </a>
+                        <a class="nav-link" href="#mapa">Mapa</a>
                     </li>
-
-                    <li class="nav-item" id="areaUsuario">
-                        <!-- O JavaScript preencherá esta área -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#autor">Sobre</a>
                     </li>
-
+                    <li class="nav-item dropdown" id="areaUsuario">
+                        <!-- Preenchido pelo app.js -->
+                    </li>
                 </ul>
-
             </div>
-
         </div>
-
     </nav>
 
     <!-- ==========================
-         Logo e Banner
+         LOGO E BANNER
     =========================== -->
+    <section class="meubh-logo">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 text-start">
+                    <img src="../../imagens/logo/Logo.png" alt="Meu Belo Horizonte" class="meubh-logo-img">
+                </div>
 
-<section class="meubh-logo">
-
-    <div class="container">
-
-        <div class="row align-items-center">
-
-            <div class="col-lg-5 text-start">
-
-                <img
-                src="../../imagens/logo/Logo.png"
-                alt="Meu Belo Horizonte"
-                class="meubh-logo-img">
-
-        </div>
-
-            <div class="col-lg-6">
-
-                <h1 class="display-4 fw-bold">
-
-                    Belo Horizonte
-
-                </h1>
-
-                <p class="lead mt-4">
-
-                    A história de Belo Horizonte pode ser
-                    observada através de seus espaços
-                    públicos, avenidas e patrimônios
-                    culturais que ajudaram a construir a
-                    identidade da capital mineira.
-
-                </p>
-
-                <p class="lead mt-4">
-
-                    BH é Quem?
-
-                </p>
-
-                <p class="mt-3">
-
-                    <strong>
-                        História • Cultura • Pessoas • Lugares
-                    </strong>
-
-                </p>
-
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">Belo Horizonte</h1>
+                    <p class="lead mt-4">
+                        A história de Belo Horizonte pode ser observada através de seus espaços
+                        públicos, avenidas e patrimônios culturais que ajudaram a construir a
+                        identidade da capital mineira.
+                    </p>
+                    <p class="lead mt-4">BH é Quem?</p>
+                    <p class="mt-3">
+                        <strong>História • Cultura • Pessoas • Lugares</strong>
+                    </p>
+                </div>
             </div>
-
         </div>
-
-    </div>
-
-</section>
+    </section>
 
     <!-- ==========================
          DESTAQUES
     =========================== -->
+    <section id="destaques" class="container mt-5">
+        <h2 class="text-center mb-4 fw-bold">Lugares em Destaque</h2>
 
-    <section
-        id="destaques"
-        class="container mt-5">
-
-        <h2 class="text-center mb-4 fw-bold">
-
-            Lugares em Destaque
-
-        </h2>
-
-        <div id="carouselDestaques"
-            class="carousel slide shadow rounded overflow-hidden"
-            data-bs-ride="carousel">
-
-            <div class="carousel-inner"
-                id="carousel-container">
-
+        <div id="carouselDestaques" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+            <div class="carousel-inner" id="carousel-container">
                 <!-- app.js -->
-
             </div>
 
-            <button
-                class="carousel-control-prev"
-                type="button"
-                data-bs-target="#carouselDestaques"
-                data-bs-slide="prev">
-
-                <span
-                    class="carousel-control-prev-icon">
-                </span>
-
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaques" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
             </button>
 
-            <button
-                class="carousel-control-next"
-                type="button"
-                data-bs-target="#carouselDestaques"
-                data-bs-slide="next">
-
-                <span
-                    class="carousel-control-next-icon">
-                </span>
-
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaques" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
             </button>
-
         </div>
-
     </section>
 
     <!-- ==========================
-         Pesquisa
+         PESQUISA E CATEGORIAS
     =========================== -->
+    <section class="container mt-5 mb-4">
+        <div class="pesquisa-area">
+            <div class="pesquisa-campo">
+                <input type="text" id="campo-pesquisa" placeholder="O que você deseja conhecer em BH?">
+                <button type="button" id="btn-pesquisa">Pesquisar</button>
+            </div>
 
-   
-<div class="row mb-4 align-items-center">
-
-    <div class="col-md-10">
-        <input
-            type="text"
-            id="campo-pesquisa"
-            class="form-control"
-            placeholder="Pesquisar lugares...">
-    </div>
-
-    <div class="col-md-2 d-flex justify-content-end">
-        <button
-            type="button"
-            id="btn-pesquisa"
-            class="btn btn-primary btn-pesquisa">
-            Pesquisar
-        </button>
-    </div>
-
-</div>
-
+            <div class="categoria-campo">
+                <label for="filtro-categoria">Filtrar por categoria:</label>
+                <select id="filtro-categoria">
+                    <option value="">Todas as categorias</option>
+                </select>
+            </div>
+        </div>
+    </section>
 
     <!-- ==========================
          TODOS OS LUGARES
     =========================== -->
-
-    <section
-        id="lugares"
-        class="container mt-5">
-
-        <h2 class="text-center mb-4 fw-bold">
-
-            Alguns Pontos Turísticos
-
-        </h2>
-
-        <div
-            id="product-list"
-            class="row g-4">
-
+    <section id="lugares" class="container mt-5">
+        <h2 class="text-center mb-4 fw-bold">Alguns Pontos Turísticos</h2>
+        <div id="product-list" class="row g-4">
             <!-- app.js -->
-
         </div>
-
     </section>
 
-<!-- ==========================
-     BH: ONTEM E HOJE
-========================== -->
+    <!-- ==========================
+         BH: ONTEM E HOJE
+    =========================== -->
+    <section id="ontem-hoje" class="container mt-5 mb-5">
+        <h2 class="text-center mb-4 fw-bold">Belo Horizonte: Ontem e Hoje</h2>
+        <p class="text-center mb-5">
+            Conheça imagens históricas que ajudam a contar a evolução da capital mineira ao longo das décadas.
+        </p>
 
-<section id="ontem-hoje" class="container mt-5 mb-5">
-
-    <h2 class="text-center mb-4 fw-bold">
-        Belo Horizonte: Ontem e Hoje
-    </h2>
-
-    <p class="text-center mb-5">
-        Conheça imagens históricas que ajudam a contar
-        a evolução da capital mineira ao longo das décadas.
-    </p>
-
-    <div class="row g-4">
-
-        <!-- Praça da Liberdade -->
-
-        <div class="col-md-4">
-
-            <div class="card h-100 shadow">
-
-                <img
-                    src="../../imagens/historicas/pracalb.jpg"
-                    class="card-img-top"
-                    alt="Praça da Liberdade antiga">
-
-                <div class="card-body">
-
-                    <h5 class="card-title">
-                        Praça da Liberdade
-                    </h5>
-
-                    <p class="card-text">
-
-                        Um dos espaços mais tradicionais
-                        de Belo Horizonte desde a fundação
-                        da cidade em 1897.
-
-                    </p>
-
+        <div class="row g-4 mb-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="../../imagens/historicas/pracalb.jpg" class="card-img-top" alt="Praça da Liberdade antiga">
+                    <div class="card-body">
+                        <h5 class="card-title">Praça da Liberdade</h5>
+                        <p class="card-text">
+                            Um dos espaços mais tradicionais de Belo Horizonte desde a fundação da cidade em 1897.
+                        </p>
+                    </div>
                 </div>
-
             </div>
 
-        </div>
-
-        <!-- Avenida Afonso Pena -->
-
-        <div class="col-md-4">
-
-            <div class="card h-100 shadow">
-
-                <img
-                    src="../../imagens/historicas/Afonso.jpg"
-                    class="card-img-top"
-                    alt="Avenida Afonso Pena antiga">
-
-                <div class="card-body">
-
-                    <h5 class="card-title">
-                        Avenida Afonso Pena
-                    </h5>
-
-                    <p class="card-text">
-
-                        Principal avenida da capital,
-                        acompanhando o crescimento
-                        urbano de Belo Horizonte.
-
-                    </p>
-
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="../../imagens/historicas/Afonso.jpg" class="card-img-top" alt="Avenida Afonso Pena antiga">
+                    <div class="card-body">
+                        <h5 class="card-title">Avenida Afonso Pena</h5>
+                        <p class="card-text">
+                            Principal avenida da capital, acompanhando o crescimento urbano de Belo Horizonte.
+                        </p>
+                    </div>
                 </div>
-
             </div>
 
-        </div>
-
-        <!-- Mercado Central -->
-
-        <div class="col-md-4">
-
-            <div class="card h-100 shadow">
-
-                <img
-                    src="../../imagens/historicas/Mercado.jpg"
-                    class="card-img-top"
-                    alt="Mercado Central antigo">
-
-                <div class="card-body">
-
-                    <h5 class="card-title">
-                        Mercado Central
-                    </h5>
-
-                    <p class="card-text">
-
-                        Um dos patrimônios culturais e
-                        gastronômicos mais importantes
-                        de Minas Gerais.
-
-                    </p>
-
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="../../imagens/historicas/Mercado.jpg" class="card-img-top" alt="Mercado Central antigo">
+                    <div class="card-body">
+                        <h5 class="card-title">Mercado Central</h5>
+                        <p class="card-text">
+                            Um dos patrimônios culturais e gastronômicos mais importantes de Minas Gerais.
+                        </p>
+                    </div>
                 </div>
-
             </div>
-
         </div>
 
-    </div>
+        <!-- Lugares históricos cadastrados dinamicamente -->
+        <div id="lista-ontem-hoje" class="row g-4"></div>
+    </section>
 
-</section>
-
-<!-- ==========================
-     MAPA TURÍSTICO
-========================== -->
-
-<section id="mapa" class="container mt-5 mb-5">
-
-    <h2 class="text-center mb-4 fw-bold">
-
-        Mapa Turístico de Belo Horizonte
-
-    </h2>
-
-    <div id="mapa-turistico"></div>
-
-</section>
-
+    <!-- ==========================
+         MAPA TURÍSTICO
+    =========================== -->
+    <section id="mapa" class="container mt-5 mb-5">
+        <h2 class="text-center mb-4 fw-bold">Mapa Turístico de Belo Horizonte</h2>
+        <div id="mapa-turistico"></div>
+    </section>
 
     <!-- ==========================
          SOBRE O DESENVOLVEDOR
     =========================== -->
-
     <section id="autor" class="container mt-5 mb-5">
+        <div class="card shadow p-4">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2>Sobre o Autor</h2>
+                    <p>
+                        Com o desejo de mostrar meu amor e admiração pela minha Belo Horizonte,
+                        resolvi criar esse projeto dessa cidade rica em história, cultura,
+                        pessoas e lugares. Este projeto foi desenvolvido com o objetivo de
+                        apresentar alguns dos principais atrativos turísticos da capital mineira
+                        de forma dinâmica, utilizando HTML, CSS, Bootstrap, JavaScript e JSON.
+                    </p>
+                    <p class="mb-0">
+                        Além dos pontos turísticos atuais, decidi criar uma área que apresentasse
+                        alguns registros históricos que ajudam a compreender a evolução urbana e
+                        cultural da cidade.
+                    </p>
+                </div>
 
-    <div class="card shadow p-4">
+                <div class="col-lg-4 text-center">
+                    <img src="../../imagens/rodape/michaelfaria.JPG" alt="Michael de Oliveira Faria" class="autor-foto">
+                    <h5 class="mt-3">Michael de Oliveira Faria</h5>
+                    <p class="curso">ADS • PUC Minas</p>
 
-        <div class="row">
-
-            <!-- COLUNA ESQUERDA -->
-
-            <div class="col-lg-8">
-
-                <h2>
-
-                    Sobre o Autor
-
-                </h2>
-
-                <p>
-
-                    Com o desejo de mostrar meu amor e 
-                    admiração pela minha Belo Horizonte,
-                    resolvi criar esse projeto dessa
-                    cidade rica em história, cultura,
-                    pessoas e lugares.
-                    Este projeto foi desenvolvido com o
-                    objetivo de apresentar alguns dos
-                    principais atrativos turísticos da
-                    capital mineira de forma dinâmica,
-                    utilizando HTML, CSS, Bootstrap,
-                    JavaScript e JSON.
-
-                </p>
-
-                <p>
-
-                    Além dos pontos turísticos atuais,
-                    decidi criar uma área que apresentasse
-                    alguns registros históricos que ajudam
-                    a compreender a evolução urbana e
-                    cultural da cidade.
-
-                </p>
-
+                    <div class="redes">
+                        <a href="https://github.com/michaelofaria" target="_blank">
+                            <img src="../../imagens/rodape/git.jpg" alt="GitHub">
+                        </a>
+                        <a href="https://www.linkedin.com/in/miichael-faria/" target="_blank">
+                            <img src="../../imagens/rodape/Linkedin.jpg" alt="LinkedIn">
+                        </a>
+                        <a href="mailto:michael.ofari@gmail.com">
+                            <img src="../../imagens/rodape/Email.jpg" alt="E-mail">
+                        </a>
+                    </div>
+                </div>
             </div>
-
-            <!-- COLUNA DIREITA -->
-
-            <div class="col-lg-4 text-center">
-
-                <img
-                    src="../../imagens/rodape/michaelfaria.JPG"
-                    alt="Michael de Oliveira Faria"
-                    class="autor-foto">
-
-                <h5 class="mt-3">
-
-                    Michael de Oliveira Faria
-
-                </h5>
-
-                <p class="curso">
-                     ADS • PUC Minas
-                </p>
-
-            <div class="redes">
-
-                <a
-                    href="https://github.com/michaelofaria"
-                    target="_blank">
-
-                <img
-                    src="../../imagens/rodape/git.jpg"
-                    alt="GitHub">
-
-                </a>
-
-                <a
-                    href="https://www.linkedin.com/in/miichael-faria/"
-                    target="_blank">
-
-                <img
-                    src="../../imagens/rodape/Linkedin.jpg"
-                    alt="LinkedIn">
-
-                </a>
-
-                <a
-                    href="mailto:michael.ofari@gmail.com">
-
-                <img
-                    src="../../imagens/rodape/Email.jpg"
-                    alt="E-mail">
-
-                </a>
-
-            </div>
-
         </div>
-
-    </div>
-
-</section>
+    </section>
 
     <!-- ==========================
          RODAPÉ
     =========================== -->
-
     <footer>
-
-    <div class="container text-center">
-
-        <h5>
-
-            Meu Belo Horizonte
-
-        </h5>
-
-        <p>
-
-            História • Cultura • Pessoas • Lugares
-
-        </p>
-
-        <p>
-
-            Projeto desenvolvido para a disciplina
-            Desenvolvimento Web.
-
-        </p>
-
-        <p>
-
-            © 2026 • Michael Faria
-
-        </p>
-
-    </div>
-
+        <div class="container text-center p-4">
+            <h5>Meu Belo Horizonte</h5>
+            <p>História • Cultura • Pessoas • Lugares</p>
+            <p>Projeto desenvolvido para a disciplina Desenvolvimento Web.</p>
+            <p class="mb-0">© 2026 • Michael Faria</p>
+        </div>
     </footer>
 
     <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
 
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
-    </script>
-
-    <!-- Mapa -->
-
+    <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
 
     <!-- App -->
-
     <script src="../scripts/app.js"></script>
-
 </body>
 
 </html>

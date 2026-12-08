@@ -12,59 +12,73 @@
 
 <body>
 
-    <main>
-        <section>
+    
+<main class="login-container">
 
-            <h1>Entrar</h1>
+    <section class="login-logo">
 
-            <p>
-                Acesse sua conta para aproveitar todas as funcionalidades
-                do Meu BH.
-            </p>
+        <img
+            src="../../imagens/logo/Logo.png"
+            alt="Logo Meu Belo Horizonte"
+            class="login-logo-img"
+        >
 
-            <form id="formLogin">
+    </section>
 
-                <div>
-                    <label for="login">Usuário</label>
+    <section class="login-card">
 
-                    <input
-                        type="text"
-                        id="login"
-                        name="login"
-                        placeholder="Digite seu usuário"
-                        required
-                    >
-                </div>
+        <h1>Entrar</h1>
 
-                <div>
-                    <label for="senha">Senha</label>
+        <p>
+            Acesse sua conta para aproveitar todas as funcionalidades
+            do Meu BH.
+        </p>
 
-                    <input
-                        type="password"
-                        id="senha"
-                        name="senha"
-                        placeholder="Digite sua senha"
-                        required
-                    >
-                </div>
+        <form id="formLogin">
 
-                <button type="submit">Entrar</button>
+            <div>
+                <label for="login">Usuário</label>
 
-            </form>
+                <input
+                    type="text"
+                    id="login"
+                    name="login"
+                    placeholder="Digite seu usuário"
+                    required
+                >
+            </div>
 
-            <p id="mensagem"></p>
+            <div>
+                <label for="senha">Senha</label>
 
-            <p>
-                Ainda não possui uma conta?
-                <a href="cadastro_usuario.html">Cadastre-se</a>
-            </p>
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    placeholder="Digite sua senha"
+                    required
+                >
+            </div>
 
-            <p>
-                <a href="index.html">Voltar para a página inicial</a>
-            </p>
+            <button type="submit">Entrar</button>
 
-        </section>
-    </main>
+        </form>
+
+        <p id="mensagem"></p>
+
+        <p>
+            Ainda não possui uma conta?
+            <a href="cadastro_usuario.html">Cadastre-se</a>
+        </p>
+
+        <p>
+            <a href="index.html">Voltar para a página inicial</a>
+        </p>
+
+    </section>
+
+</main>
+
 
     <script src="../scripts/login.js"></script>
 

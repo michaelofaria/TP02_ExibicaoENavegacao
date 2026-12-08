@@ -1,17 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Cadastrar Lugar | Meu BH</title>
 
     <!-- Bootstrap -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
-        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- CSS do projeto -->
     <link rel="stylesheet" href="../css/styles.css">
@@ -22,312 +18,208 @@
     <!-- CABEÇALHO -->
     <nav class="navbar navbar-expand-lg navbar-dark">
         <div class="container">
-
             <a class="navbar-brand fw-bold" href="index.html">
                 Meu Belo Horizonte
             </a>
 
-            <div class="navbar-nav ms-auto">
-                <a class="nav-link" href="index.html">
-                    Página inicial
-                </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuCadastroLugar"
+                aria-controls="menuCadastroLugar" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-                <a class="nav-link" href="#" id="btnSair">
-                    Sair
-                </a>
+            <div class="collapse navbar-collapse" id="menuCadastroLugar">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Página inicial</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cadastro_historico.html">Cadastrar lugar histórico</a>
+                    </li>
+                    <li class="nav-item dropdown" id="areaUsuarioCadastro">
+                        <a class="nav-link" href="#" id="btnSair">Sair</a>
+                    </li>
+                </ul>
             </div>
-
         </div>
     </nav>
 
-    <!-- FORMULÁRIO -->
-    <main class="container my-5">
+    <!-- FORMULÁRIO UNIFICADO -->
+    <main class="form-sistema-container">
 
-        <h1 class="text-center mb-3 fw-bold">
-            Cadastrar novo lugar
-        </h1>
+        <div class="form-sistema-card">
+            <h1 class="text-center fw-bold">Cadastrar lugar</h1>
+            <p class="text-center subtitulo-form">
+                Adicione ou edite pontos turísticos e espaços culturais de Belo Horizonte. Área exclusiva para administradores.
+            </p>
 
-        <p class="text-center mb-5">
-            Área exclusiva para administradores do Meu BH.
-        </p>
+            <div id="mensagem" class="mb-4"></div>
 
-        <div id="mensagem" class="mb-4"></div>
+            <form id="formLugar">
+                <div class="row g-3">
 
-        <form id="formLugar">
-
-            <div class="row g-3">
-
-                <div class="col-md-8">
-                    <label for="nome" class="form-label">
-                        Nome do lugar
-                    </label>
-
-                    <input
-                        type="text"
-                        class="form-control"
-                        id="nome"
-                        required>
-                </div>
-
-                <div class="col-md-4">
-                    <label for="categoria" class="form-label">
-                        Categoria
-                    </label>
-
-                    <input
-                        type="text"
-                        class="form-control"
-                        id="categoria"
-                        required>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="bairro" class="form-label">
-                        Bairro
-                    </label>
-
-                    <input
-                        type="text"
-                        class="form-control"
-                        id="bairro"
-                        required>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="endereco" class="form-label">
-                        Endereço
-                    </label>
-
-                    <input
-                        type="text"
-                        class="form-control"
-                        id="endereco"
-                        required>
-                </div>
-
-                <div class="col-12">
-                    <label for="descricao" class="form-label">
-                        Descrição resumida
-                    </label>
-
-                    <textarea
-                        class="form-control"
-                        id="descricao"
-                        rows="3"
-                        required></textarea>
-                </div>
-
-                <div class="col-12">
-                    <label for="conteudo" class="form-label">
-                        Descrição completa
-                    </label>
-
-                    <textarea
-                        class="form-control"
-                        id="conteudo"
-                        rows="5"
-                        required></textarea>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="imagemPrincipal" class="form-label">
-                        Caminho da imagem principal
-                    </label>
-
-                    <input
-                        type="text"
-                        class="form-control"
-                        id="imagemPrincipal"
-                        placeholder="../../../imagens/..."
-                        required>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="visitacao" class="form-label">
-                        Nível de visitação
-                    </label>
-
-                    <select class="form-select" id="visitacao" required>
-                        <option value="">Selecione</option>
-                        <option value="Baixa">Baixa</option>
-                        <option value="Média">Média</option>
-                        <option value="Alta">Alta</option>
-                        <option value="Muito Alta">Muito Alta</option>
-                    </select>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="melhorPeriodo" class="form-label">
-                        Melhor período para visitar
-                    </label>
-
-                    <input
-                        type="text"
-                        class="form-control"
-                        id="melhorPeriodo"
-                        required>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="patrimonio" class="form-label">
-                        Patrimônio cultural
-                    </label>
-
-                    <input
-                        type="text"
-                        class="form-control"
-                        id="patrimonio"
-                        required>
-                </div>
-
-                <div class="col-12">
-                    <label for="curiosidade" class="form-label">
-                        Curiosidade
-                    </label>
-
-                    <textarea
-                        class="form-control"
-                        id="curiosidade"
-                        rows="3"
-                        required></textarea>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="latitude" class="form-label">
-                        Latitude
-                    </label>
-
-                    <input
-                        type="number"
-                        step="any"
-                        class="form-control"
-                        id="latitude">
-                </div>
-
-                <div class="col-md-6">
-                    <label for="longitude" class="form-label">
-                        Longitude
-                    </label>
-
-                    <input
-                        type="number"
-                        step="any"
-                        class="form-control"
-                        id="longitude">
-                </div>
-
-                <div class="col-12">
-                    <div class="form-check">
-                        <input
-                            type="checkbox"
-                            class="form-check-input"
-                            id="destaque">
-
-                        <label class="form-check-label" for="destaque">
-                            Exibir no carrossel de destaques
-                        </label>
+                    <div class="col-md-8">
+                        <label for="nome" class="form-label">Nome do lugar *</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Ex.: Mirante das Mangabeiras" required>
                     </div>
-                </div>
 
-                <div class="col-12">
-                    <button type="submit" class="btn btn-primary w-100">
-                        Cadastrar lugar
-                    </button>
-                </div>
+                    <div class="col-md-4">
+                        <label for="categoria" class="form-label">Categoria *</label>
+                        <select class="form-select" id="categoria" required>
+                            <option value="">Carregando categorias...</option>
+                        </select>
+                    </div>
 
+                    <div class="col-md-6">
+                        <label for="bairro" class="form-label">Bairro *</label>
+                        <input type="text" class="form-control" id="bairro" placeholder="Ex.: Mangabeiras" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="endereco" class="form-label">Endereço *</label>
+                        <input type="text" class="form-control" id="endereco" required>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="descricao" class="form-label">Descrição curta *</label>
+                        <textarea class="form-control" id="descricao" rows="2" required></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="conteudo" class="form-label">Descrição completa *</label>
+                        <textarea class="form-control" id="conteudo" rows="4" required></textarea>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="visitacao" class="form-label">Nível de visitação *</label>
+                        <select class="form-select" id="visitacao" required>
+                            <option value="">Selecione</option>
+                            <option value="Baixa">Baixa</option>
+                            <option value="Média">Média</option>
+                            <option value="Alta">Alta</option>
+                            <option value="Muito Alta">Muito Alta</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-8">
+                        <label for="melhorPeriodo" class="form-label">Melhor período para visitar *</label>
+                        <input type="text" class="form-control" id="melhorPeriodo" placeholder="Ex.: Abril a setembro, no fim da tarde" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="patrimonio" class="form-label">Patrimônio cultural *</label>
+                        <input type="text" class="form-control" id="patrimonio" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="curiosidade" class="form-label">Curiosidade *</label>
+                        <input type="text" class="form-control" id="curiosidade" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="latitude" class="form-label">Latitude (opcional)</label>
+                        <input type="text" class="form-control" id="latitude" placeholder="Ex.: -19.9523">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="longitude" class="form-label">Longitude (opcional)</label>
+                        <input type="text" class="form-control" id="longitude" placeholder="Ex.: -43.9153">
+                    </div>
+
+                    <!-- 4 UPLOADS DE IMAGEM E PRÉ-VISUALIZAÇÕES -->
+                    <div class="col-md-6">
+                        <label for="foto1" class="form-label">Imagem 1 *</label>
+                        <input type="file" class="form-control" id="foto1" accept="image/*">
+                        <img id="previewFoto1" src="" alt="Prévia Imagem 1" class="img-thumbnail mt-2 d-none" style="max-height: 120px;">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="foto2" class="form-label">Imagem 2 *</label>
+                        <input type="file" class="form-control" id="foto2" accept="image/*">
+                        <img id="previewFoto2" src="" alt="Prévia Imagem 2" class="img-thumbnail mt-2 d-none" style="max-height: 120px;">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="foto3" class="form-label">Imagem 3 *</label>
+                        <input type="file" class="form-control" id="foto3" accept="image/*">
+                        <img id="previewFoto3" src="" alt="Prévia Imagem 3" class="img-thumbnail mt-2 d-none" style="max-height: 120px;">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="foto4" class="form-label">Imagem 4 *</label>
+                        <input type="file" class="form-control" id="foto4" accept="image/*">
+                        <img id="previewFoto4" src="" alt="Prévia Imagem 4" class="img-thumbnail mt-2 d-none" style="max-height: 120px;">
+                    </div>
+
+                    <!-- SELETOR DA IMAGEM PRINCIPAL -->
+                    <div class="col-md-8">
+                        <label for="imagemPrincipalIndex" class="form-label">Qual imagem será a principal? *</label>
+                        <select class="form-select" id="imagemPrincipalIndex" required>
+                            <option value="0">Imagem 1</option>
+                            <option value="1">Imagem 2</option>
+                            <option value="2">Imagem 3</option>
+                            <option value="3">Imagem 4</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4 d-flex align-items-end">
+                        <div class="form-check mb-2">
+                            <input type="checkbox" class="form-check-input" id="destaque">
+                            <label class="form-check-label" for="destaque">
+                                Exibir nos destaques
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="col-12 form-acoes">
+                        <button type="submit" class="btn btn-primary w-100" id="btnSubmitLugar">
+                            Cadastrar lugar
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+
+            <hr class="my-5">
+
+            <h2 class="text-center mb-4">Lugares Cadastrados</h2>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Categoria</th>
+                            <th>Bairro</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listaLugares"></tbody>
+                </table>
             </div>
 
-        </form>
-
-
-        <hr class="my-5">
-
-<h2 class="text-center mb-4">
-
-    Lugares Cadastrados
-
-</h2>
-
-<div class="table-responsive">
-
-    <table class="table table-striped table-hover">
-
-        <thead>
-
-            <tr>
-
-                <th>Nome</th>
-
-                <th>Categoria</th>
-
-                <th>Bairro</th>
-
-                <th>Ações</th>
-
-            </tr>
-
-        </thead>
-
-        <tbody id="listaLugares">
-
-        </tbody>
-
-    </table>
-
-</div>
-        <div class="text-center mt-4">
-            <a href="index.html" class="btn btn-outline-secondary">
-                Voltar para a página inicial
-            </a>
+            <div class="text-center mt-4">
+                <a href="index.html" class="btn btn-outline-primary">
+                    Voltar para a página inicial
+                </a>
+            </div>
         </div>
-
-<hr class="my-5">
-
-<h2 class="text-center mb-4">
-    Lugares Cadastrados
-</h2>
-
-<div class="table-responsive">
-
-    <table
-        class="table table-striped table-hover">
-
-        <thead>
-
-            <tr>
-
-                <th>Nome</th>
-
-                <th>Categoria</th>
-
-                <th>Bairro</th>
-
-                <th>Ações</th>
-
-            </tr>
-
-        </thead>
-
-        <tbody id="listaLugares">
-
-        </tbody>
-
-    </table>
-
-</div>
 
     </main>
 
     <!-- RODAPÉ -->
-    <footer>
-        <div class="container text-center">
+    <footer class="text-center p-4">
+        <div class="container">
             <h5>Meu Belo Horizonte</h5>
             <p>História • Cultura • Pessoas • Lugares</p>
-            <p>© 2026 • Michael Faria</p>
+            <p class="mb-0">© 2026 • Michael Faria</p>
         </div>
     </footer>
 
-    <script src="../scripts/cadastro_lugares.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
 
+    <!-- JavaScript da página -->
+    <script src="../scripts/cadastro_lugares.js"></script>
 </body>
+
 </html>

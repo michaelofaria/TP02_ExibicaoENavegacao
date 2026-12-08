@@ -83,14 +83,11 @@ if (formulario) {
             throw new Error("Não foi possível realizar o cadastro.");
         }
 
-        mensagem.textContent = "Cadastro realizado com sucesso!";
+        alert("Cadastro realizado com sucesso!");
 
         formulario.reset();
 
-        // Redireciona para a tela de login
-        setTimeout(() => {
-            window.location.href = "login.html";
-        }, 1500);
+        window.location.href = "login.html";
 
     } catch (erro) {
         console.error("Erro no cadastro:", erro);
