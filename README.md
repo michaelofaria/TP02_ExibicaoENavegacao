@@ -51,26 +51,26 @@ As informações são organizadas em:
 
 ## Imagens Geral do Site - Desktop
 
-![Tela 01](./imagens/site/Tela_Site_Completa.png)
+![Tela 01](projeto/public/imagens/site/Tela_Site_Completa.png)
 
-![Tela 02](./imagens/site/Tela_de_Menu.png)
+![Tela 02](projeto/public/imagens/site/Tela_de_Menu.png)
 
-![Tela 03](./imagens/site/Tela_de_Login.png)
+![Tela 03](projeto/public/imagens/site/Tela_de_Login.png)
 
-![Tela 04](./imagens/site/Tela_de_Edição_de_Lugares.png)
+![Tela 04](projeto/public/imagens/site/Tela_de_Edição_de_lugares.png)
 
-![Tela 05](./imagens/site/Tela_de_Cadastro.png)
+![Tela 05](projeto/public/imagens/site/Tela_de_Cadastro.png)
 
-![Tela 06](./imagens/site/Tela_de_Cadastro-edição_de_lugares_históricos.png)
+![Tela 06](projeto/public/imagens/site/Tela_de_cadastro-edição_de_lugares_históricos.png)
 
-![Tela 07](./imagens/site/Tela_de_Cadastro_de_lugares.png)
+![Tela 07](projeto/public/imagens/site/Tela_de_Cadastro_de_lugares.png)
 
 ## Imagens Geral do Site - Aparelho móvel
 
-![Tela 01](./imagens/site/Celular_01.png)
+![Tela 01](projeto/public/imagens/site/Celular_01.png)
 
-![Tela 02](./imagens/site/Celular_02.png)
+![Tela 02](projeto/public/imagens/site/Celular_02.png)
 
-![Tela 03](./imagens/site/Celular_03.png)
+![Tela 03](projeto/public/imagens/site/Celular_03.png)
 
-![Tela 04](./imagens/site/Celular_04.png)
+![Tela 04](projeto/public/imagens/site/Celular_04.png)
