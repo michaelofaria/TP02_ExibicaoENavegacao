@@ -33,37 +33,48 @@ As informações são organizadas em:
   - Melhor período para visitação
   - Nível de visitação
 
+- Página de Favoritos
+  - Informações completas do local favoritado pelo usuário
+
+- Página de Registro de Lugares para Admin
+  - Possibilidade de cadastrar lugar
+  - Possibilidade de editar e excluir lugares
+
+- Página de Registro de Lugares Históricos para Admin
+  - Possibilidade de cadastrar lugares históricos
+  - Possibilidade de editar e excluir lugares
+
+- Mapa
+  - Possibilidade de visualizar o registro do local no mapa
+
 ---
-
-## Observação
-
-![Logo](./assets/imagens/logo/Logo.png)
-
-A imagem da logo foi gerada pelo Copilot a partir de um prompt compartilhando informações sobre o trabalho e uma imagem da Praça Raul Soares para auxiliar no desenvolvimento da imagem.
 
 
 ## Imagens Geral do Site - Desktop 
 
-Imagem da tela principal do site
 
-![Tela Principal](./assets/imagens/site/SiteCompleto.png)
+![Tela 01]("../../imagens/site/Tela_Site_Completa.png")
 
-Imagem da tela de detalhes do site
+![Tela 02]("../../imagens/site/Tela_de_Menu.png")
 
-![Tela de Detalhes](./assets/imagens/site/SiteDetalhesCompleto.png)
+![Tela 03]("../../imagens/site/Tela_de_Login.png")
 
-## Imagens Geral do Site - Mobile
+![Tela 04]("../../imagens/site/Tela_de_Edição_de_Lugares.png")
 
-Imagem da interface responsiva do sistema visualizada por meio das Ferramentas do Desenvolvedor (DevTools) do navegador.
+![Tela 05]("../../imagens/site/Tela_de_Cadastro.png")
 
-Imagem 01
-![Visão Celular](./assets/imagens/site/ImagemCelular.png)
+![Tela 06]("../../imagens/site/Tela_de_Cadastro-edição_de_lugares_históricos.png")
 
-Imagem 02
-![Visão Celular](./assets/imagens/site/ImagemCelular2.png)
+![Tela 07]("../../imagens/site/Tela_de_Cadastro_de_lugares.png")
 
-Imagem 03
-![Visão Celular](./assets/imagens/site/ImagemCelular3.png)
 
-Imagem 04
-![Visão Celular](./assets/imagens/site/ImagemCelular4.png)
+## Imagens Geral do Site - Aparelho móvel
+
+
+![Tela 01]("../../imagens/site/Celular_01.png")
+
+![Tela 02]("../../imagens/site/Celular_02.png")
+
+![Tela 03]("../../imagens/site/Celular_03.png")
+
+![Tela 04]("../../imagens/site/Celular_04.png")
